@@ -43,3 +43,7 @@ The catalogue is a directory snapshot. Stay relationships distinguish direct des
 
 Festival sources and descriptions are stored in catalogue/data/festivals.json. Source links open the Karnataka Department of Tourism's pages.
 
+
+## Current production routing
+
+The public site uses the yaartrii Vercel project. Its project-level rewrite forwards /ai-api/* on yaartrii.vercel.app to the web project for the same repository. Production Turso and Gemini variables are configured on web. Keep both projects connected to main. For a new standalone deployment, set the variables on that deployment as described above.
