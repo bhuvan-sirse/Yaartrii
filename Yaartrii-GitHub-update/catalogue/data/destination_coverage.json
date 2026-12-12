@@ -1,0 +1,767 @@
+[
+  {
+    "destination_id": "place-bengaluru",
+    "name": "Bengaluru",
+    "district": "Bengaluru Urban",
+    "direct_stays": 14,
+    "same_district_candidates": 1,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-bengaluru-rural",
+    "name": "Bengaluru Rural",
+    "district": "Bengaluru Rural",
+    "direct_stays": 5,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-mysuru",
+    "name": "Mysuru",
+    "district": "Mysuru",
+    "direct_stays": 2,
+    "same_district_candidates": 2,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-coorg",
+    "name": "Coorg",
+    "district": "Kodagu",
+    "direct_stays": 14,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 3,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-chikkamagaluru",
+    "name": "Chikkamagaluru",
+    "district": "Chikkamagaluru",
+    "direct_stays": 18,
+    "same_district_candidates": 4,
+    "regional_food_suggestions": 16,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-udupi",
+    "name": "Udupi",
+    "district": "Udupi",
+    "direct_stays": 11,
+    "same_district_candidates": 3,
+    "regional_food_suggestions": 24,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-uttara-kannada",
+    "name": "Uttara Kannada",
+    "district": "Uttara Kannada",
+    "direct_stays": 0,
+    "same_district_candidates": 5,
+    "regional_food_suggestions": 24,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-dakshina-kannada",
+    "name": "Dakshina Kannada",
+    "district": "Dakshina Kannada",
+    "direct_stays": 0,
+    "same_district_candidates": 5,
+    "regional_food_suggestions": 24,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-gadag",
+    "name": "Gadag",
+    "district": "Gadag",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-chamarajanagara",
+    "name": "Chamarajanagara",
+    "district": "Chamarajanagara",
+    "direct_stays": 0,
+    "same_district_candidates": 6,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-shivamogga",
+    "name": "Shivamogga",
+    "district": "Shivamogga",
+    "direct_stays": 4,
+    "same_district_candidates": 3,
+    "regional_food_suggestions": 2,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-belagavi",
+    "name": "Belagavi",
+    "district": "Belagavi",
+    "direct_stays": 3,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-ballari",
+    "name": "Ballari",
+    "district": "Ballari",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-raichur",
+    "name": "Raichur",
+    "district": "Raichur",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-tumakuru",
+    "name": "Tumakuru",
+    "district": "Tumakuru",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-vijayanagara",
+    "name": "Vijayanagara",
+    "district": "Vijayanagara",
+    "direct_stays": 0,
+    "same_district_candidates": 2,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-dharwad",
+    "name": "Dharwad",
+    "district": "Dharwad",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-mandya",
+    "name": "Mandya",
+    "district": "Mandya",
+    "direct_stays": 0,
+    "same_district_candidates": 4,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-yadgiri",
+    "name": "Yadgiri",
+    "district": "Yadgiri",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-davanagere",
+    "name": "Davanagere",
+    "district": "Davanagere",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-kalaburagi",
+    "name": "Kalaburagi",
+    "district": "Kalaburagi",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-haveri",
+    "name": "Haveri",
+    "district": "Haveri",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-chitradurga",
+    "name": "Chitradurga",
+    "district": "Chitradurga",
+    "direct_stays": 1,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-kolar",
+    "name": "Kolar",
+    "district": "Kolar",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-hassan",
+    "name": "Hassan",
+    "district": "Hassan",
+    "direct_stays": 0,
+    "same_district_candidates": 3,
+    "regional_food_suggestions": 2,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-chikkaballapur",
+    "name": "Chikkaballapur",
+    "district": "Chikkaballapur",
+    "direct_stays": 0,
+    "same_district_candidates": 1,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-ramanagara",
+    "name": "Ramanagara",
+    "district": "Ramanagara",
+    "direct_stays": 0,
+    "same_district_candidates": 2,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-bagalkote",
+    "name": "Bagalkote",
+    "district": "Bagalkote",
+    "direct_stays": 0,
+    "same_district_candidates": 2,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-bidar",
+    "name": "Bidar",
+    "district": "Bidar",
+    "direct_stays": 3,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-koppal",
+    "name": "Koppal",
+    "district": "Koppal",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-vijayapura",
+    "name": "Vijayapura",
+    "district": "Vijayapura",
+    "direct_stays": 2,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-hampi",
+    "name": "Hampi",
+    "district": "Vijayanagara",
+    "direct_stays": 2,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-pattadakal",
+    "name": "Pattadakal",
+    "district": "Bagalkote",
+    "direct_stays": 0,
+    "same_district_candidates": 2,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-halebidu",
+    "name": "Halebidu",
+    "district": "Hassan",
+    "direct_stays": 1,
+    "same_district_candidates": 2,
+    "regional_food_suggestions": 16,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-badami",
+    "name": "Badami",
+    "district": "Bagalkote",
+    "direct_stays": 2,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-hubballi",
+    "name": "Hubballi",
+    "district": "Dharwad",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-belur",
+    "name": "Belur",
+    "district": "Hassan",
+    "direct_stays": 2,
+    "same_district_candidates": 1,
+    "regional_food_suggestions": 16,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-aihole",
+    "name": "Aihole",
+    "district": "Bagalkote",
+    "direct_stays": 0,
+    "same_district_candidates": 2,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-srirangapatna",
+    "name": "Srirangapatna",
+    "district": "Mandya",
+    "direct_stays": 3,
+    "same_district_candidates": 1,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-murudeshwar",
+    "name": "Murudeshwar",
+    "district": "Uttara Kannada",
+    "direct_stays": 0,
+    "same_district_candidates": 5,
+    "regional_food_suggestions": 24,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-agumbe",
+    "name": "Agumbe",
+    "district": "Shivamogga",
+    "direct_stays": 1,
+    "same_district_candidates": 6,
+    "regional_food_suggestions": 16,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-sakleshpur",
+    "name": "Sakleshpur",
+    "district": "Hassan",
+    "direct_stays": 0,
+    "same_district_candidates": 3,
+    "regional_food_suggestions": 16,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-devarayanadurga",
+    "name": "Devarayanadurga",
+    "district": "Tumakuru",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-kemmanagundi",
+    "name": "Kemmanagundi",
+    "district": "Chikkamagaluru",
+    "direct_stays": 0,
+    "same_district_candidates": 22,
+    "regional_food_suggestions": 2,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-himavad-gopalaswamy-betta",
+    "name": "Himavad Gopalaswamy Betta",
+    "district": "Chamarajanagara",
+    "direct_stays": 0,
+    "same_district_candidates": 6,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-male-mahadeshwara-hills",
+    "name": "Male Mahadeshwara Hills",
+    "district": "Chamarajanagara",
+    "direct_stays": 0,
+    "same_district_candidates": 6,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-nagara",
+    "name": "Nagara",
+    "district": "Shivamogga",
+    "direct_stays": 0,
+    "same_district_candidates": 7,
+    "regional_food_suggestions": 2,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-sagara",
+    "name": "Sagara",
+    "district": "Shivamogga",
+    "direct_stays": 0,
+    "same_district_candidates": 7,
+    "regional_food_suggestions": 2,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-barkur",
+    "name": "Barkur",
+    "district": "Udupi",
+    "direct_stays": 0,
+    "same_district_candidates": 14,
+    "regional_food_suggestions": 24,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-magadi",
+    "name": "Magadi",
+    "district": "Ramanagara",
+    "direct_stays": 0,
+    "same_district_candidates": 2,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-harihara",
+    "name": "Harihara",
+    "district": "Davanagere",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-nanjangudu",
+    "name": "Nanjangudu",
+    "district": "Mysuru",
+    "direct_stays": 0,
+    "same_district_candidates": 4,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-keladi",
+    "name": "Keladi",
+    "district": "Shivamogga",
+    "direct_stays": 0,
+    "same_district_candidates": 7,
+    "regional_food_suggestions": 2,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-basavakalyana",
+    "name": "Basavakalyana",
+    "district": "Bidar",
+    "direct_stays": 0,
+    "same_district_candidates": 3,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-talakadu",
+    "name": "Talakadu",
+    "district": "Mysuru",
+    "direct_stays": 0,
+    "same_district_candidates": 4,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-melukote",
+    "name": "Melukote",
+    "district": "Mandya",
+    "direct_stays": 0,
+    "same_district_candidates": 4,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-suthoor-matha",
+    "name": "Suthoor Matha",
+    "district": "Mysuru",
+    "direct_stays": 0,
+    "same_district_candidates": 4,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-kittur-fort",
+    "name": "Kittur Fort",
+    "district": "Belagavi",
+    "direct_stays": 0,
+    "same_district_candidates": 3,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-sanganakallu",
+    "name": "Sanganakallu",
+    "district": "Ballari",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-anegundi",
+    "name": "Anegundi",
+    "district": "Koppal",
+    "direct_stays": 0,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-sri-sogala-kshetra",
+    "name": "Sri Sogala Kshetra",
+    "district": "Belagavi",
+    "direct_stays": 0,
+    "same_district_candidates": 3,
+    "regional_food_suggestions": 13,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-sonda",
+    "name": "Sonda",
+    "district": "Uttara Kannada",
+    "direct_stays": 0,
+    "same_district_candidates": 5,
+    "regional_food_suggestions": 24,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-gudibande",
+    "name": "Gudibande",
+    "district": "Chikkaballapur",
+    "direct_stays": 0,
+    "same_district_candidates": 1,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-kasarkod-beach",
+    "name": "Kasarkod Beach",
+    "district": "Uttara Kannada",
+    "direct_stays": 0,
+    "same_district_candidates": 5,
+    "regional_food_suggestions": 24,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-kurumgad-island",
+    "name": "Kurumgad Island",
+    "district": "Uttara Kannada",
+    "direct_stays": 0,
+    "same_district_candidates": 5,
+    "regional_food_suggestions": 24,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-kateelu",
+    "name": "Kateelu",
+    "district": "Dakshina Kannada",
+    "direct_stays": 0,
+    "same_district_candidates": 5,
+    "regional_food_suggestions": 24,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-kalasa",
+    "name": "Kalasa",
+    "district": "Chikkamagaluru",
+    "direct_stays": 2,
+    "same_district_candidates": 20,
+    "regional_food_suggestions": 2,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-horanadu",
+    "name": "Horanadu",
+    "district": "Chikkamagaluru",
+    "direct_stays": 0,
+    "same_district_candidates": 22,
+    "regional_food_suggestions": 2,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-sringeri",
+    "name": "Sringeri",
+    "district": "Chikkamagaluru",
+    "direct_stays": 1,
+    "same_district_candidates": 21,
+    "regional_food_suggestions": 16,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-gomatagiri",
+    "name": "Gomatagiri",
+    "district": "Mysuru",
+    "direct_stays": 0,
+    "same_district_candidates": 4,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-tala-kaveri",
+    "name": "Tala Kaveri",
+    "district": "Kodagu",
+    "direct_stays": 0,
+    "same_district_candidates": 14,
+    "regional_food_suggestions": 3,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-dharmasthala",
+    "name": "Dharmasthala",
+    "district": "Dakshina Kannada",
+    "direct_stays": 0,
+    "same_district_candidates": 5,
+    "regional_food_suggestions": 24,
+    "needs_stay_research": true
+  },
+  {
+    "destination_id": "place-gokarna",
+    "name": "Gokarna",
+    "district": "Uttara Kannada",
+    "direct_stays": 1,
+    "same_district_candidates": 4,
+    "regional_food_suggestions": 24,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-dandeli",
+    "name": "Dandeli",
+    "district": "Uttara Kannada",
+    "direct_stays": 2,
+    "same_district_candidates": 3,
+    "regional_food_suggestions": 38,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-nandi-hills",
+    "name": "Nandi Hills",
+    "district": "Chikkaballapur",
+    "direct_stays": 1,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-kabini",
+    "name": "Kabini",
+    "district": "Mysuru",
+    "direct_stays": 1,
+    "same_district_candidates": 3,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-shivanasamudra",
+    "name": "Shivanasamudra",
+    "district": "Chamarajanagara",
+    "direct_stays": 1,
+    "same_district_candidates": 5,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-bandipur",
+    "name": "Bandipur",
+    "district": "Chamarajanagara",
+    "direct_stays": 4,
+    "same_district_candidates": 2,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-karwar",
+    "name": "Karwar",
+    "district": "Uttara Kannada",
+    "direct_stays": 2,
+    "same_district_candidates": 3,
+    "regional_food_suggestions": 24,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-nagarhole",
+    "name": "Nagarhole",
+    "district": "Mysuru",
+    "direct_stays": 1,
+    "same_district_candidates": 3,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-mangaluru",
+    "name": "Mangaluru",
+    "district": "Dakshina Kannada",
+    "direct_stays": 5,
+    "same_district_candidates": 0,
+    "regional_food_suggestions": 24,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-b-r-hills",
+    "name": "B R Hills",
+    "district": "Chamarajanagara",
+    "direct_stays": 1,
+    "same_district_candidates": 5,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-bheemeshwari",
+    "name": "Bheemeshwari",
+    "district": "Mandya",
+    "direct_stays": 1,
+    "same_district_candidates": 3,
+    "regional_food_suggestions": 21,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-jog-falls",
+    "name": "Jog Falls",
+    "district": "Shivamogga",
+    "direct_stays": 2,
+    "same_district_candidates": 5,
+    "regional_food_suggestions": 16,
+    "needs_stay_research": false
+  },
+  {
+    "destination_id": "place-kudremukh",
+    "name": "Kudremukh",
+    "district": "Chikkamagaluru",
+    "direct_stays": 1,
+    "same_district_candidates": 21,
+    "regional_food_suggestions": 16,
+    "needs_stay_research": false
+  }
+]

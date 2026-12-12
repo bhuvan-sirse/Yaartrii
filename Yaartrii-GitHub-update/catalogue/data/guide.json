@@ -1,0 +1,871 @@
+[
+  {
+    "id": "coorg",
+    "slug": "coorg",
+    "name": "Coorg",
+    "district": "Kodagu",
+    "category": "Nature",
+    "description": "Coffee estates, misted hills and the old-world quiet of the Western Ghats.",
+    "detailedDescription": "Coorg, or Kodagu, is a verdant highland district shaped by coffee and spice estates, forested slopes and rivers. Madikeri makes a useful base for viewpoints and heritage towns, while smaller villages offer a slower estate-led rhythm.",
+    "images": [
+      "/images/destinations/coorg.jpg"
+    ],
+    "imageAlt": "Mandalpatti peak and the Western Ghats in Coorg",
+    "coordinates": {
+      "lat": 12.4244,
+      "lng": 75.7382
+    },
+    "attractions": [
+      "Mandalpatti",
+      "Madikeri Fort",
+      "Talakaveri"
+    ],
+    "experiences": [
+      "Coffee-estate walks",
+      "Western Ghats viewpoints",
+      "Kodava cuisine"
+    ],
+    "duration": "2–3 days",
+    "bestTime": "October to March",
+    "nearbyServices": {
+      "stays": [
+        "Estate stays near Madikeri",
+        "Homestays around Kushalnagar"
+      ],
+      "restaurants": [
+        "Local Kodava restaurants in Madikeri",
+        "Cafés in Kushalnagar"
+      ],
+      "transportation": [
+        "Madikeri bus stand",
+        "Taxis and local buses from Mysuru"
+      ]
+    }
+  },
+  {
+    "id": "hampi",
+    "slug": "hampi",
+    "name": "Hampi",
+    "district": "Ballari",
+    "category": "Heritage",
+    "description": "A surreal boulder-strewn UNESCO landscape of temples and royal ruins.",
+    "detailedDescription": "Hampi preserves the remains of the Vijayanagara Empire across a dramatic granite landscape beside the Tungabhadra River. The UNESCO World Heritage site includes temples, bazaar streets and royal enclosures, best explored slowly by foot, bicycle or local vehicle.",
+    "images": [
+      "/images/destinations/hampi.jpg"
+    ],
+    "imageAlt": "Sunset over Hampi's rocky landscape and monuments",
+    "coordinates": {
+      "lat": 15.335,
+      "lng": 76.46
+    },
+    "attractions": [
+      "Virupaksha Temple",
+      "Vijaya Vittala Temple",
+      "Hampi Bazaar"
+    ],
+    "experiences": [
+      "Sunrise walks among boulders",
+      "Coracle rides on the Tungabhadra",
+      "Temple-architecture trails"
+    ],
+    "duration": "2–3 days",
+    "bestTime": "October to February",
+    "nearbyServices": {
+      "stays": [
+        "Guesthouses in Hospet",
+        "Heritage stays around Hampi Bazaar"
+      ],
+      "restaurants": [
+        "Local eateries near Hampi Bazaar",
+        "Restaurants in Hospet"
+      ],
+      "transportation": [
+        "Hospet Junction",
+        "KSRTC buses",
+        "Local autos and taxis"
+      ]
+    }
+  },
+  {
+    "id": "gokarna",
+    "slug": "gokarna",
+    "name": "Gokarna",
+    "district": "Uttara Kannada",
+    "category": "Beaches",
+    "description": "Sacred shorelines, cliff paths and unhurried Arabian Sea coves.",
+    "detailedDescription": "Gokarna combines an active pilgrimage town with a series of beaches south of the centre. Pilgrimage sites sit close to town, while Om Beach and nearby coves offer coastal walks and quieter days by the sea.",
+    "images": [
+      "/images/destinations/gokarna.jpg"
+    ],
+    "imageAlt": "Sunset over Gokarna beach",
+    "coordinates": {
+      "lat": 14.5479,
+      "lng": 74.3188
+    },
+    "attractions": [
+      "Mahabaleshwar Temple",
+      "Om Beach",
+      "Mirjan Fort"
+    ],
+    "experiences": [
+      "Beach walks",
+      "Temple visits",
+      "Cliffside sunset viewpoints"
+    ],
+    "duration": "2–3 days",
+    "bestTime": "October to March",
+    "nearbyServices": {
+      "stays": [
+        "Guesthouses in Gokarna town",
+        "Beach stays near Om Beach"
+      ],
+      "restaurants": [
+        "Town cafés",
+        "Coastal seafood restaurants"
+      ],
+      "transportation": [
+        "Gokarna Road railway station",
+        "KSRTC buses",
+        "Local taxis"
+      ]
+    }
+  },
+  {
+    "id": "chikkamagaluru",
+    "slug": "chikkamagaluru",
+    "name": "Chikkamagaluru",
+    "district": "Chikkamagaluru",
+    "category": "Nature",
+    "description": "Coffee estates and high ridges in Karnataka's Malnad country.",
+    "detailedDescription": "Chikkamagaluru is known for plantation landscapes, forested hills and peaks of the Baba Budangiri range. Mullayanagiri, the state's highest peak, is a major viewpoint; the town is also well placed for drives through the Malnad.",
+    "images": [
+      "/images/destinations/chikkamagaluru.jpg"
+    ],
+    "imageAlt": "Mullayanagiri peak near Chikkamagaluru",
+    "coordinates": {
+      "lat": 13.3153,
+      "lng": 75.7763
+    },
+    "attractions": [
+      "Mullayanagiri",
+      "Baba Budangiri",
+      "Hebbe Falls"
+    ],
+    "experiences": [
+      "Coffee-estate visits",
+      "Mountain drives",
+      "Western Ghats trekking"
+    ],
+    "duration": "2–4 days",
+    "bestTime": "September to March",
+    "nearbyServices": {
+      "stays": [
+        "Town hotels",
+        "Coffee-estate stays in Malnad"
+      ],
+      "restaurants": [
+        "Local Malnad restaurants",
+        "Cafés in Chikkamagaluru"
+      ],
+      "transportation": [
+        "Chikkamagaluru bus stand",
+        "Taxis",
+        "Mangalore or Bengaluru rail links"
+      ]
+    }
+  },
+  {
+    "id": "mysuru",
+    "slug": "mysuru",
+    "name": "Mysuru",
+    "district": "Mysuru",
+    "category": "Heritage",
+    "description": "Royal architecture, gardens and living traditions of the former kingdom.",
+    "detailedDescription": "Mysuru is a southern Karnataka city celebrated for the Mysore Palace, broad boulevards, markets and Darshani. Its heritage is closely tied to the Wadiyar court, while parks and museums give a relaxed structure to a city visit.",
+    "images": [
+      "/images/destinations/mysuru-palace.jpg"
+    ],
+    "imageAlt": "Full front view of Mysuru Palace",
+    "coordinates": {
+      "lat": 12.3052,
+      "lng": 76.655
+    },
+    "attractions": [
+      "Mysore Palace",
+      "Chamundi Hill",
+      "Brindavan Gardens"
+    ],
+    "experiences": [
+      "Palace architecture tour",
+      "Devaraja Market walk",
+      "Dasara cultural experiences"
+    ],
+    "duration": "2 days",
+    "bestTime": "October to February",
+    "nearbyServices": {
+      "stays": [
+        "Hotels near Mysuru Palace",
+        "Stays around Kuvempunagar"
+      ],
+      "restaurants": [
+        "Mysuru-style restaurants",
+        "Cafés near Devaraja Market"
+      ],
+      "transportation": [
+        "Mysuru Junction",
+        "City buses",
+        "Metro not available"
+      ]
+    }
+  },
+  {
+    "id": "udupi",
+    "slug": "udupi",
+    "name": "Udupi",
+    "district": "Udupi",
+    "category": "Spiritual",
+    "description": "Coastal pilgrimage traditions, temple streets and island beaches.",
+    "detailedDescription": "Udupi is known for the Sri Krishna Matha and its temple-town culture, alongside an extensive coastal stretch of beaches and islands. St Mary's Island is a separate excursion, reached by authorised boat services subject to conditions.",
+    "images": [
+      "/images/destinations/udupi.jpg"
+    ],
+    "imageAlt": "St. Mary's Island near Udupi",
+    "coordinates": {
+      "lat": 13.3409,
+      "lng": 74.7421
+    },
+    "attractions": [
+      "Sri Krishna Matha",
+      "St Mary's Island",
+      "Malpe Beach"
+    ],
+    "experiences": [
+      "Temple visits",
+      "Coastal walks",
+      "Udupi vegetarian cuisine"
+    ],
+    "duration": "2 days",
+    "bestTime": "October to February",
+    "nearbyServices": {
+      "stays": [
+        "Hotels in Udupi town",
+        "Stays near Malpe"
+      ],
+      "restaurants": [
+        "Udupi-style vegetarian restaurants",
+        "Malpe waterfront eateries"
+      ],
+      "transportation": [
+        "Udupi railway station",
+        "KSRTC buses",
+        "Local taxis"
+      ]
+    }
+  },
+  {
+    "id": "jog-falls",
+    "slug": "jog-falls",
+    "name": "Jog Falls",
+    "district": "Shivamogga",
+    "category": "Nature",
+    "description": "One of Karnataka's great cascades, framed by the Western Ghats.",
+    "detailedDescription": "Jog Falls is where the Sharavati River descends in a dramatic sequence of drops near Sagara in Shivamogga district. The viewpoint and surrounding forest are most impressive after the monsoon, when water and mist are strongest.",
+    "images": [
+      "/images/destinations/jog-falls.jpg"
+    ],
+    "imageAlt": "Jog Falls waterfall in Shivamogga",
+    "coordinates": {
+      "lat": 14.2296,
+      "lng": 74.811
+    },
+    "attractions": [
+      "Main Jog Falls viewpoint",
+      "Jindal Park",
+      "Sharavati valley"
+    ],
+    "experiences": [
+      "Monsoon waterfall viewing",
+      "Western Ghats drives",
+      "Nature walks where permitted"
+    ],
+    "duration": "1–2 days",
+    "bestTime": "July to January",
+    "nearbyServices": {
+      "stays": [
+        "Hotels in Sagara",
+        "Small stays near Jog Falls"
+      ],
+      "restaurants": [
+        "Sagara restaurants",
+        "Local eateries near the falls"
+      ],
+      "transportation": [
+        "Talaguppa railway station",
+        "Sagara or Talaguppa buses",
+        "Taxis"
+      ]
+    }
+  },
+  {
+    "id": "badami",
+    "slug": "badami",
+    "name": "Badami",
+    "district": "Bagalkote",
+    "category": "Heritage",
+    "description": "Red sandstone cave temples above Agastya Lake.",
+    "detailedDescription": "Badami was an early Chalukyan capital, best known for cave temples cut into sandstone cliffs and monumental structures around Agastya Lake. The red rock setting and nearby architecture make it a concentrated heritage stop.",
+    "images": [
+      "/images/destinations/badami.jpg"
+    ],
+    "imageAlt": "Agastya Lake and sandstone temples in Badami",
+    "coordinates": {
+      "lat": 15.9149,
+      "lng": 75.6768
+    },
+    "attractions": [
+      "Badami Cave Temples",
+      "Bhutanatha Temple",
+      "Agastya Lake"
+    ],
+    "experiences": [
+      "Cave-temple walk",
+      "Cliff viewpoints",
+      "Local stone-architecture study"
+    ],
+    "duration": "1–2 days",
+    "bestTime": "October to February",
+    "nearbyServices": {
+      "stays": [
+        "Hotels near Badami town",
+        "Homestays in Bagalkote district"
+      ],
+      "restaurants": [
+        "Local Karnataka restaurants",
+        "Town cafés"
+      ],
+      "transportation": [
+        "Badami Road railway station",
+        "Bagalkote buses",
+        "Local taxis"
+      ]
+    }
+  },
+  {
+    "id": "pattadakal",
+    "slug": "pattadakal",
+    "name": "Pattadakal",
+    "district": "Bagalkote",
+    "category": "Heritage",
+    "description": "A UNESCO ensemble of eighth-century Chalukyan temples.",
+    "detailedDescription": "Pattadakal preserves a significant group of Hindu and Jain temples from the Chalukyan period, with architectural influences gathered along the Malaprabha River. It is often visited with nearby Aihole and Badami.",
+    "images": [
+      "/images/destinations/pattadakal.jpg"
+    ],
+    "imageAlt": "Temple ensemble at Pattadakal monuments",
+    "coordinates": {
+      "lat": 15.9482,
+      "lng": 75.8167
+    },
+    "attractions": [
+      "Virupaksha Temple",
+      "Mallikarjuna Temple",
+      "Pattadakal temple complex"
+    ],
+    "experiences": [
+      "World Heritage architecture walk",
+      "Chalukyan sculpture study",
+      "Heritage circuit with Badami"
+    ],
+    "duration": "Half day",
+    "bestTime": "October to February",
+    "nearbyServices": {
+      "stays": [
+        "Hotels in Badami",
+        "Stays in Bagalkote"
+      ],
+      "restaurants": [
+        "Restaurants in Badami",
+        "Local eateries near Aihole road"
+      ],
+      "transportation": [
+        "Bagalkote or Badami by road",
+        "Local taxis"
+      ]
+    }
+  },
+  {
+    "id": "dandeli",
+    "slug": "dandeli",
+    "name": "Dandeli",
+    "district": "Uttara Kannada",
+    "category": "Adventure",
+    "description": "River forests and wildlife country in the Western Ghats.",
+    "detailedDescription": "Dandeli is a forested destination in Uttara Kannada, associated with the Kali River and the surrounding reserve landscape. Activities should follow season and official forest rules, as access and river conditions vary.",
+    "images": [
+      "/images/destinations/dandeli.jpg"
+    ],
+    "imageAlt": "A brown boobook in Dandeli, Karnataka",
+    "coordinates": {
+      "lat": 15.2475,
+      "lng": 74.6183
+    },
+    "attractions": [
+      "Dandeli Wildlife Sanctuary",
+      "Syntheri Rocks",
+      "Kali River"
+    ],
+    "experiences": [
+      "Birdwatching",
+      "Nature walks",
+      "Water activities when officially permitted"
+    ],
+    "duration": "2–3 days",
+    "bestTime": "October to May",
+    "nearbyServices": {
+      "stays": [
+        "Nature and forest-edge stays",
+        "Hotels in Dandeli town"
+      ],
+      "restaurants": [
+        "Local restaurants in Dandeli",
+        "Resort dining where booked"
+      ],
+      "transportation": [
+        "Dandeli bus stand",
+        "Alnavar or Dharwad rail links",
+        "Local taxis"
+      ]
+    }
+  },
+  {
+    "id": "agumbe",
+    "slug": "agumbe",
+    "name": "Agumbe",
+    "district": "Shivamogga",
+    "category": "Nature",
+    "description": "A mist-rich rainforest village known as the Cherrapunji of the South.",
+    "detailedDescription": "Agumbe lies in the Malnad region of the Western Ghats and is noted for rainforest, sunset viewpoints and heavy monsoon rainfall. Its landscape and biodiversity make it rewarding for patient nature visits, especially with a local guide.",
+    "images": [
+      "/images/destinations/agumbe.jpg"
+    ],
+    "imageAlt": "Sunset view across the Western Ghats at Agumbe",
+    "coordinates": {
+      "lat": 13.5087,
+      "lng": 75.0959
+    },
+    "attractions": [
+      "Sunset viewpoint",
+      "Jogigundi",
+      "Kavaledurga Fort"
+    ],
+    "experiences": [
+      "Rainforest walks",
+      "Monsoon photography",
+      "Guided biodiversity walks"
+    ],
+    "duration": "1–2 days",
+    "bestTime": "October to February",
+    "nearbyServices": {
+      "stays": [
+        "Village stays and homestays",
+        "Hotels in nearby Sringeri or Thirthahalli"
+      ],
+      "restaurants": [
+        "Simple local food in Agumbe",
+        "Restaurants in nearby towns"
+      ],
+      "transportation": [
+        "Thirthahalli or Udupi by road",
+        "Local taxis"
+      ]
+    }
+  },
+  {
+    "id": "sakleshpur",
+    "slug": "sakleshpur",
+    "name": "Sakleshpur",
+    "district": "Hassan",
+    "category": "Nature",
+    "description": "Cool plantation hills along the old Bengaluru–Mangaluru railway corridor.",
+    "detailedDescription": "Sakleshpur is a plantation town in the Hassan district, set amid slopes of coffee, pepper and areca in the Western Ghats. It is valued for rail-side heritage, monsoon greens and manageable nature trails.",
+    "images": [
+      "/images/destinations/sakleshpur.jpg"
+    ],
+    "imageAlt": "Sakleshpur landscape in Hassan district",
+    "coordinates": {
+      "lat": 12.9442,
+      "lng": 75.784
+    },
+    "attractions": [
+      "Manjarabad Fort",
+      "Bisle viewpoint",
+      "Jenukal Gudda"
+    ],
+    "experiences": [
+      "Plantation walks",
+      "Trekking",
+      "Old rail-corridor scenery"
+    ],
+    "duration": "2 days",
+    "bestTime": "October to March",
+    "nearbyServices": {
+      "stays": [
+        "Homestays in Sakleshpur",
+        "Coffee-estate stays"
+      ],
+      "restaurants": [
+        "Local town restaurants",
+        "Estate dining"
+      ],
+      "transportation": [
+        "Sakleshpur railway station",
+        "Bengaluru–Mangaluru highway",
+        "Local taxis"
+      ]
+    }
+  },
+  {
+    "id": "belur",
+    "slug": "belur",
+    "name": "Belur",
+    "district": "Hassan",
+    "category": "Heritage",
+    "description": "A Hoysala temple town renowned for intricate carved stone.",
+    "detailedDescription": "Belur's Chennakeshava Temple is a major Hoysala-era complex celebrated for sculpted pillars, exterior friezes and the site's enduring traditions of worship. Belur pairs naturally with Halebidu for a focused heritage journey.",
+    "images": [
+      "/images/destinations/belur.jpg"
+    ],
+    "imageAlt": "Chennakeshava Temple in Belur, Karnataka",
+    "coordinates": {
+      "lat": 13.1638,
+      "lng": 75.8687
+    },
+    "attractions": [
+      "Chennakeshava Temple",
+      "Kappe Chennigaraya Temple"
+    ],
+    "experiences": [
+      "Temple sculpture study",
+      "Heritage walks",
+      "Hoysala architecture circuit"
+    ],
+    "duration": "Half day",
+    "bestTime": "October to March",
+    "nearbyServices": {
+      "stays": [
+        "Hotels in Belur",
+        "Stays in nearby Hassan"
+      ],
+      "restaurants": [
+        "Local vegetarian restaurants",
+        "Town cafés"
+      ],
+      "transportation": [
+        "Hassan by road",
+        "Local taxis and buses"
+      ]
+    }
+  },
+  {
+    "id": "halebidu",
+    "slug": "halebidu",
+    "name": "Halebidu",
+    "district": "Hassan",
+    "category": "Heritage",
+    "description": "A former Hoysala capital of finely carved temple sculpture.",
+    "detailedDescription": "Halebidu preserves the Hoysaleswara Temple and an exceptional record of Hoysala sculpture, carving and architecture. The complex is one of Karnataka's essential heritage sites and is close to Belur.",
+    "images": [
+      "/images/destinations/halebidu.jpg"
+    ],
+    "imageAlt": "Hoysaleswara Temple in Halebidu",
+    "coordinates": {
+      "lat": 13.2157,
+      "lng": 75.9911
+    },
+    "attractions": [
+      "Hoysaleswara Temple",
+      "Kedareshwara Temple"
+    ],
+    "experiences": [
+      "Sculpture trail",
+      "Temple photography",
+      "Belur–Halebidu heritage circuit"
+    ],
+    "duration": "Half day",
+    "bestTime": "October to March",
+    "nearbyServices": {
+      "stays": [
+        "Hotels in Belur",
+        "Stays in Hassan"
+      ],
+      "restaurants": [
+        "Local restaurants near the temple",
+        "Hassan dining"
+      ],
+      "transportation": [
+        "Hassan by road",
+        "Local taxis"
+      ]
+    }
+  },
+  {
+    "id": "murudeshwar",
+    "slug": "murudeshwar",
+    "name": "Murudeshwar",
+    "district": "Uttara Kannada",
+    "category": "Spiritual",
+    "description": "A monumental Shiva temple rising beside the Arabian Sea.",
+    "detailedDescription": "Murudeshwar is a coastal temple town dominated by a large Shiva statue and multi-storey temple complex beside the sea. The setting and coastal views make it a distinctive pilgrimage and short seaside stop.",
+    "images": [
+      "/images/destinations/murudeshwar.jpg"
+    ],
+    "imageAlt": "Murudeshwar Shiva temple and statue in Karnataka",
+    "coordinates": {
+      "lat": 14.0942,
+      "lng": 74.4851
+    },
+    "attractions": [
+      "Murudeshwar Temple",
+      "Raja Gopura",
+      "Murudeshwar Beach"
+    ],
+    "experiences": [
+      "Temple visit",
+      "Coastal sunset",
+      "Sea-view walk"
+    ],
+    "duration": "1 day",
+    "bestTime": "October to March",
+    "nearbyServices": {
+      "stays": [
+        "Seaside hotels in Murudeshwar",
+        "Stays along NH 66"
+      ],
+      "restaurants": [
+        "Temple-town restaurants",
+        "Coastal seafood dining"
+      ],
+      "transportation": [
+        "Murudeshwar railway station",
+        "NH 66 buses",
+        "Local taxis"
+      ]
+    }
+  },
+  {
+    "id": "nandi-hills",
+    "slug": "nandi-hills",
+    "name": "Nandi Hills",
+    "district": "Chikkaballapura",
+    "category": "Nature",
+    "description": "An iconic hilltop sunrise destination near Bengaluru.",
+    "detailedDescription": "Nandi Hills is a historic hill station in Chikkaballapura district, reached by a winding road from the Deccan plain. Its viewpoints, fort remains and cooler morning air make it popular for early visits.",
+    "images": [
+      "/images/destinations/nandi-hills.jpg"
+    ],
+    "imageAlt": "Fog over Nandi Hills",
+    "coordinates": {
+      "lat": 13.3702,
+      "lng": 77.6835
+    },
+    "attractions": [
+      "Tipu's Drop",
+      "Fort walls",
+      "Amruth Sarovar"
+    ],
+    "experiences": [
+      "Sunrise viewpoint",
+      "Short hill walks",
+      "Historic fort circuit"
+    ],
+    "duration": "Half day",
+    "bestTime": "September to February",
+    "nearbyServices": {
+      "stays": [
+        "Chikkaballapura hotels",
+        "Bengaluru or Devanahalli stays"
+      ],
+      "restaurants": [
+        "Hilltop cafés and eateries",
+        "Chikkaballapura restaurants"
+      ],
+      "transportation": [
+        "Road from Bengaluru",
+        "Local taxis",
+        "Buses to Chikkaballapura"
+      ]
+    }
+  },
+  {
+    "id": "kabini",
+    "slug": "kabini",
+    "name": "Kabini",
+    "district": "Mysuru",
+    "category": "Adventure",
+    "description": "Reservoir forests at the edge of Nagarahole's wildlife landscape.",
+    "detailedDescription": "Kabini, around the reservoir and forest region east of Nagarahole, is known for wildlife sightings, birdlife and river scenery. Forest safaris and boating are regulated and must be booked through authorised channels.",
+    "images": [
+      "/images/destinations/kabini.jpg"
+    ],
+    "imageAlt": "Kabini reservoir and surrounding wildlife landscape",
+    "coordinates": {
+      "lat": 11.957,
+      "lng": 76.263
+    },
+    "attractions": [
+      "Kabini River",
+      "Nagarahole National Park",
+      "Kabini Reservoir"
+    ],
+    "experiences": [
+      "Authorised wildlife safari",
+      "Birdwatching",
+      "River sunset views"
+    ],
+    "duration": "2–3 days",
+    "bestTime": "October to May",
+    "nearbyServices": {
+      "stays": [
+        "Forest-edge lodges",
+        "Kabini resort and homestay options"
+      ],
+      "restaurants": [
+        "Dining at authorised stays",
+        "H D Kote restaurants"
+      ],
+      "transportation": [
+        "Mysuru by road",
+        "Local transport or arranged resort transfers"
+      ]
+    }
+  },
+  {
+    "id": "kudremukh",
+    "slug": "kudremukh",
+    "name": "Kudremukh",
+    "district": "Chikkamagaluru",
+    "category": "Adventure",
+    "description": "A protected highland landscape of rolling shola grasslands.",
+    "detailedDescription": "Kudremukh is a vast protected hill landscape known for horse-shaped ridgelines, grasslands and monsoon forests. Trekking is regulated, and routes should be undertaken only through authorised access and local guidance.",
+    "images": [
+      "/images/destinations/kudremukh.jpg"
+    ],
+    "imageAlt": "Rolling hills of Kudremukh National Park",
+    "coordinates": {
+      "lat": 13.2257,
+      "lng": 75.2461
+    },
+    "attractions": [
+      "Kudremukh Peak",
+      "Gangamoola",
+      "Hanuman Gundi Falls"
+    ],
+    "experiences": [
+      "Authorised trekking",
+      "Shola and grassland walking",
+      "Rainforest birding"
+    ],
+    "duration": "2 days",
+    "bestTime": "October to February",
+    "nearbyServices": {
+      "stays": [
+        "Homestays near Kalasa",
+        "Nature stays around Kudremukh"
+      ],
+      "restaurants": [
+        "Local Malnad restaurants",
+        "Kalasa eateries"
+      ],
+      "transportation": [
+        "Kalasa by road",
+        "Taxis from Chikkamagaluru or Mangaluru"
+      ]
+    }
+  },
+  {
+    "id": "shivanasamudra",
+    "slug": "shivanasamudra",
+    "name": "Shivanasamudra",
+    "district": "Mandya",
+    "category": "Nature",
+    "description": "Twin segments of the Kaveri tumbling over ancient granite.",
+    "detailedDescription": "Shivanasamudra is an island in the Kaveri with Gaganachukki and Bharachukki, two major waterfall views. The temple at the island's core adds a spiritual dimension, while water flow varies substantially by season.",
+    "images": [
+      "/images/destinations/shivanasamudra.jpg"
+    ],
+    "imageAlt": "Kaveri waterfalls at Shivanasamudra",
+    "coordinates": {
+      "lat": 12.3072,
+      "lng": 77.1659
+    },
+    "attractions": [
+      "Gaganachukki Falls",
+      "Bharachukki Falls",
+      "Ranganathaswamy Temple"
+    ],
+    "experiences": [
+      "Waterfall viewpoints",
+      "Temple visit",
+      "River landscape drives"
+    ],
+    "duration": "Half day",
+    "bestTime": "July to November",
+    "nearbyServices": {
+      "stays": [
+        "Kollegal hotels",
+        "Mysuru or Malavalli stays"
+      ],
+      "restaurants": [
+        "Kollegal restaurants",
+        "Small local eateries"
+      ],
+      "transportation": [
+        "Mysuru–Bengaluru road route",
+        "Taxis or buses via Malavalli"
+      ]
+    }
+  },
+  {
+    "id": "sringeri",
+    "slug": "sringeri",
+    "name": "Sringeri",
+    "district": "Chikkamagaluru",
+    "category": "Spiritual",
+    "description": "A revered Tunga river pilgrimage town in the Malnad hills.",
+    "detailedDescription": "Sringeri is known for the Sharada Peetham, a monastic and pilgrimage centre beside the Tunga River. The town combines temple traditions, river ghats and a quiet Malnad setting.",
+    "images": [
+      "/images/destinations/sringeri.jpg"
+    ],
+    "imageAlt": "Sharada temple and Tunga river setting at Sringeri",
+    "coordinates": {
+      "lat": 13.4168,
+      "lng": 75.2528
+    },
+    "attractions": [
+      "Sri Sharada Temple",
+      "Tunga river ghats",
+      "Vidyashankara Temple"
+    ],
+    "experiences": [
+      "Temple darshan",
+      "River ghats walk",
+      "Malnad village drive"
+    ],
+    "duration": "1–2 days",
+    "bestTime": "October to February",
+    "nearbyServices": {
+      "stays": [
+        "Temple guest accommodation subject to availability",
+        "Hotels and homestays in Sringeri"
+      ],
+      "restaurants": [
+        "Temple dining facilities",
+        "Local restaurants"
+      ],
+      "transportation": [
+        "By road from Chikkamagaluru",
+        "Local taxis and buses"
+      ]
+    }
+  }
+]

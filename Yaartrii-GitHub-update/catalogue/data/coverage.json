@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "restaurants": 9,
+    "local_food": 65,
+    "stays": 120,
+    "destinations": 85,
+    "attractions": 94,
+    "districts": 31,
+    "accommodation_categories": 29,
+    "food_catalogue_candidates": 80,
+    "registered_homestays": 5,
+    "destination_stays_mapping": 439,
+    "destination_food_mapping": 1429,
+    "restaurant_menus": 0,
+    "destination_coverage": 85
+  },
+  "direct_destination_coverage": 32,
+  "district_candidate_coverage": 69,
+  "source_date": "2026-12-11",
+  "exhaustive": false,
+  "blockers": [
+    "Dynamic registered homestay directory returned no records without district selection; only indexed excerpts captured.",
+    "Full destination/attraction site crawl not performed; inherited catalogue retained.",
+    "No verified live menus, availability or rates.",
+    "Same-district candidates are not verified nearby properties.",
+    "Food catalogue candidates need source or restaurant verification."
+  ]
+}

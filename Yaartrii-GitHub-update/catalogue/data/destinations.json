@@ -1,0 +1,1446 @@
+[
+  {
+    "id": "place-bengaluru",
+    "slug": "bengaluru",
+    "name": "Bengaluru",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Bengaluru Urban",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [
+      "Bangalore"
+    ],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-bengaluru-rural",
+    "slug": "bengaluru-rural",
+    "name": "Bengaluru Rural",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Bengaluru Rural",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-mysuru",
+    "slug": "mysuru",
+    "name": "Mysuru",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Mysuru",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [
+      "Mysore"
+    ],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-coorg",
+    "slug": "coorg",
+    "name": "Coorg",
+    "categories": [
+      "district_or_region",
+      "hill"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/hill-station-sites/"
+    ],
+    "district": "Kodagu",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [
+      "Kodagu"
+    ],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-chikkamagaluru",
+    "slug": "chikkamagaluru",
+    "name": "Chikkamagaluru",
+    "categories": [
+      "district_or_region",
+      "hill"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/hill-station-sites/"
+    ],
+    "district": "Chikkamagaluru",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-udupi",
+    "slug": "udupi",
+    "name": "Udupi",
+    "categories": [
+      "district_or_region",
+      "coastal"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/coastal-sites/"
+    ],
+    "district": "Udupi",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-uttara-kannada",
+    "slug": "uttara-kannada",
+    "name": "Uttara Kannada",
+    "categories": [
+      "district_or_region",
+      "coastal"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/coastal-sites/"
+    ],
+    "district": "Uttara Kannada",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-dakshina-kannada",
+    "slug": "dakshina-kannada",
+    "name": "Dakshina Kannada",
+    "categories": [
+      "district_or_region",
+      "coastal"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/coastal-sites/"
+    ],
+    "district": "Dakshina Kannada",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-gadag",
+    "slug": "gadag",
+    "name": "Gadag",
+    "categories": [
+      "district_or_region",
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Gadag",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-chamarajanagara",
+    "slug": "chamarajanagara",
+    "name": "Chamarajanagara",
+    "categories": [
+      "district_or_region",
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Chamarajanagara",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-shivamogga",
+    "slug": "shivamogga",
+    "name": "Shivamogga",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Shivamogga",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-belagavi",
+    "slug": "belagavi",
+    "name": "Belagavi",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Belagavi",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-ballari",
+    "slug": "ballari",
+    "name": "Ballari",
+    "categories": [
+      "district_or_region",
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Ballari",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-raichur",
+    "slug": "raichur",
+    "name": "Raichur",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Raichur",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-tumakuru",
+    "slug": "tumakuru",
+    "name": "Tumakuru",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Tumakuru",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-vijayanagara",
+    "slug": "vijayanagara",
+    "name": "Vijayanagara",
+    "categories": [
+      "district_or_region",
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Vijayanagara",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-dharwad",
+    "slug": "dharwad",
+    "name": "Dharwad",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Dharwad",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-mandya",
+    "slug": "mandya",
+    "name": "Mandya",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Mandya",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-yadgiri",
+    "slug": "yadgiri",
+    "name": "Yadgiri",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Yadgiri",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-davanagere",
+    "slug": "davanagere",
+    "name": "Davanagere",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Davanagere",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-kalaburagi",
+    "slug": "kalaburagi",
+    "name": "Kalaburagi",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Kalaburagi",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-haveri",
+    "slug": "haveri",
+    "name": "Haveri",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Haveri",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-chitradurga",
+    "slug": "chitradurga",
+    "name": "Chitradurga",
+    "categories": [
+      "district_or_region",
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Chitradurga",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-kolar",
+    "slug": "kolar",
+    "name": "Kolar",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Kolar",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-hassan",
+    "slug": "hassan",
+    "name": "Hassan",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Hassan",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-chikkaballapur",
+    "slug": "chikkaballapur",
+    "name": "Chikkaballapur",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Chikkaballapur",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-ramanagara",
+    "slug": "ramanagara",
+    "name": "Ramanagara",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Ramanagara",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-bagalkote",
+    "slug": "bagalkote",
+    "name": "Bagalkote",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Bagalkote",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-bidar",
+    "slug": "bidar",
+    "name": "Bidar",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Bidar",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-koppal",
+    "slug": "koppal",
+    "name": "Koppal",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Koppal",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-vijayapura",
+    "slug": "vijayapura",
+    "name": "Vijayapura",
+    "categories": [
+      "district_or_region"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Vijayapura",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [
+      "Bijapura",
+      "Bijapur"
+    ],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-hampi",
+    "slug": "hampi",
+    "name": "Hampi",
+    "categories": [
+      "featured",
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Vijayanagara",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-pattadakal",
+    "slug": "pattadakal",
+    "name": "Pattadakal",
+    "categories": [
+      "featured",
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Bagalkote",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-halebidu",
+    "slug": "halebidu",
+    "name": "Halebidu",
+    "categories": [
+      "featured",
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Hassan",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [
+      "Halebeedu"
+    ],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-badami",
+    "slug": "badami",
+    "name": "Badami",
+    "categories": [
+      "featured",
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Bagalkote",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [
+      "Badami Cave Temples"
+    ],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-hubballi",
+    "slug": "hubballi",
+    "name": "Hubballi",
+    "categories": [
+      "featured"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/"
+    ],
+    "district": "Dharwad",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-belur",
+    "slug": "belur",
+    "name": "Belur",
+    "categories": [
+      "featured",
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Hassan",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [
+      "Beluru"
+    ],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-aihole",
+    "slug": "aihole",
+    "name": "Aihole",
+    "categories": [
+      "featured",
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Bagalkote",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-srirangapatna",
+    "slug": "srirangapatna",
+    "name": "Srirangapatna",
+    "categories": [
+      "featured",
+      "heritage",
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/heritage-sites/",
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Mandya",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [
+      "Srirangapatana"
+    ],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-murudeshwar",
+    "slug": "murudeshwar",
+    "name": "Murudeshwar",
+    "categories": [
+      "featured",
+      "coastal",
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/",
+      "https://karnatakatourism.org/en/destinations/coastal-sites/",
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Uttara Kannada",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [
+      "Murudeshwara"
+    ],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-agumbe",
+    "slug": "agumbe",
+    "name": "Agumbe",
+    "categories": [
+      "hill"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/hill-station-sites/"
+    ],
+    "district": "Shivamogga",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-sakleshpur",
+    "slug": "sakleshpur",
+    "name": "Sakleshpur",
+    "categories": [
+      "hill"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/hill-station-sites/"
+    ],
+    "district": "Hassan",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-devarayanadurga",
+    "slug": "devarayanadurga",
+    "name": "Devarayanadurga",
+    "categories": [
+      "hill"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/hill-station-sites/"
+    ],
+    "district": "Tumakuru",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-kemmanagundi",
+    "slug": "kemmanagundi",
+    "name": "Kemmanagundi",
+    "categories": [
+      "hill"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/hill-station-sites/"
+    ],
+    "district": "Chikkamagaluru",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-himavad-gopalaswamy-betta",
+    "slug": "himavad-gopalaswamy-betta",
+    "name": "Himavad Gopalaswamy Betta",
+    "categories": [
+      "hill"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/hill-station-sites/"
+    ],
+    "district": "Chamarajanagara",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-male-mahadeshwara-hills",
+    "slug": "male-mahadeshwara-hills",
+    "name": "Male Mahadeshwara Hills",
+    "categories": [
+      "hill"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/hill-station-sites/"
+    ],
+    "district": "Chamarajanagara",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [
+      "MM Hills"
+    ],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-nagara",
+    "slug": "nagara",
+    "name": "Nagara",
+    "categories": [
+      "hill",
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/hill-station-sites/",
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Shivamogga",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [
+      "Bidanur",
+      "Bidanoor"
+    ],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-sagara",
+    "slug": "sagara",
+    "name": "Sagara",
+    "categories": [
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Shivamogga",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-barkur",
+    "slug": "barkur",
+    "name": "Barkur",
+    "categories": [
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Udupi",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-magadi",
+    "slug": "magadi",
+    "name": "Magadi",
+    "categories": [
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Ramanagara",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-harihara",
+    "slug": "harihara",
+    "name": "Harihara",
+    "categories": [
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Davanagere",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-nanjangudu",
+    "slug": "nanjangudu",
+    "name": "Nanjangudu",
+    "categories": [
+      "heritage",
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/",
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Mysuru",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-keladi",
+    "slug": "keladi",
+    "name": "Keladi",
+    "categories": [
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Shivamogga",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-basavakalyana",
+    "slug": "basavakalyana",
+    "name": "Basavakalyana",
+    "categories": [
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Bidar",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-talakadu",
+    "slug": "talakadu",
+    "name": "Talakadu",
+    "categories": [
+      "heritage",
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/",
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Mysuru",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-melukote",
+    "slug": "melukote",
+    "name": "Melukote",
+    "categories": [
+      "heritage",
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/",
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Mandya",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-suthoor-matha",
+    "slug": "suthoor-matha",
+    "name": "Suthoor Matha",
+    "categories": [
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Mysuru",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-kittur-fort",
+    "slug": "kittur-fort",
+    "name": "Kittur Fort",
+    "categories": [
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Belagavi",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-sanganakallu",
+    "slug": "sanganakallu",
+    "name": "Sanganakallu",
+    "categories": [
+      "heritage"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/"
+    ],
+    "district": "Ballari",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-anegundi",
+    "slug": "anegundi",
+    "name": "Anegundi",
+    "categories": [
+      "heritage",
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/",
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Koppal",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-sri-sogala-kshetra",
+    "slug": "sri-sogala-kshetra",
+    "name": "Sri Sogala Kshetra",
+    "categories": [
+      "heritage",
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/",
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Belagavi",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-sonda",
+    "slug": "sonda",
+    "name": "Sonda",
+    "categories": [
+      "heritage",
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/",
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Uttara Kannada",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [
+      "Sodhe"
+    ],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-gudibande",
+    "slug": "gudibande",
+    "name": "Gudibande",
+    "categories": [
+      "heritage",
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/heritage-sites/",
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Chikkaballapur",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-kasarkod-beach",
+    "slug": "kasarkod-beach",
+    "name": "Kasarkod Beach",
+    "categories": [
+      "coastal"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/coastal-sites/"
+    ],
+    "district": "Uttara Kannada",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-kurumgad-island",
+    "slug": "kurumgad-island",
+    "name": "Kurumgad Island",
+    "categories": [
+      "coastal"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/coastal-sites/"
+    ],
+    "district": "Uttara Kannada",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-kateelu",
+    "slug": "kateelu",
+    "name": "Kateelu",
+    "categories": [
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Dakshina Kannada",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-kalasa",
+    "slug": "kalasa",
+    "name": "Kalasa",
+    "categories": [
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Chikkamagaluru",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-horanadu",
+    "slug": "horanadu",
+    "name": "Horanadu",
+    "categories": [
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Chikkamagaluru",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-sringeri",
+    "slug": "sringeri",
+    "name": "Sringeri",
+    "categories": [
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Chikkamagaluru",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-gomatagiri",
+    "slug": "gomatagiri",
+    "name": "Gomatagiri",
+    "categories": [
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Mysuru",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-tala-kaveri",
+    "slug": "tala-kaveri",
+    "name": "Tala Kaveri",
+    "categories": [
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Kodagu",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [
+      "Talacauvery"
+    ],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-dharmasthala",
+    "slug": "dharmasthala",
+    "name": "Dharmasthala",
+    "categories": [
+      "spiritual"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/destinations/spiritual-religious-sites/"
+    ],
+    "district": "Dakshina Kannada",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-gokarna",
+    "slug": "gokarna",
+    "name": "Gokarna",
+    "categories": [
+      "accommodation_locality"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/blogs/accommodations/"
+    ],
+    "district": "Uttara Kannada",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-dandeli",
+    "slug": "dandeli",
+    "name": "Dandeli",
+    "categories": [
+      "accommodation_locality"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/blogs/accommodations/"
+    ],
+    "district": "Uttara Kannada",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-nandi-hills",
+    "slug": "nandi-hills",
+    "name": "Nandi Hills",
+    "categories": [
+      "accommodation_locality"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/blogs/accommodations/"
+    ],
+    "district": "Chikkaballapur",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-kabini",
+    "slug": "kabini",
+    "name": "Kabini",
+    "categories": [
+      "accommodation_locality"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/blogs/accommodations/"
+    ],
+    "district": "Mysuru",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-shivanasamudra",
+    "slug": "shivanasamudra",
+    "name": "Shivanasamudra",
+    "categories": [
+      "accommodation_locality"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/blogs/accommodations/"
+    ],
+    "district": "Chamarajanagara",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-bandipur",
+    "slug": "bandipur",
+    "name": "Bandipur",
+    "categories": [
+      "accommodation_locality"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/blogs/accommodations/"
+    ],
+    "district": "Chamarajanagara",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-karwar",
+    "slug": "karwar",
+    "name": "Karwar",
+    "categories": [
+      "accommodation_locality"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/blogs/accommodations/"
+    ],
+    "district": "Uttara Kannada",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-nagarhole",
+    "slug": "nagarhole",
+    "name": "Nagarhole",
+    "categories": [
+      "accommodation_locality"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/blogs/accommodations/"
+    ],
+    "district": "Mysuru",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-mangaluru",
+    "slug": "mangaluru",
+    "name": "Mangaluru",
+    "categories": [
+      "accommodation_locality"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/blogs/accommodations/"
+    ],
+    "district": "Dakshina Kannada",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-b-r-hills",
+    "slug": "b-r-hills",
+    "name": "B R Hills",
+    "categories": [
+      "accommodation_locality"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/blogs/accommodations/"
+    ],
+    "district": "Chamarajanagara",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-bheemeshwari",
+    "slug": "bheemeshwari",
+    "name": "Bheemeshwari",
+    "categories": [
+      "accommodation_locality"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/blogs/accommodations/"
+    ],
+    "district": "Mandya",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-jog-falls",
+    "slug": "jog-falls",
+    "name": "Jog Falls",
+    "categories": [
+      "hill"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/attractions/"
+    ],
+    "district": "Shivamogga",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  },
+  {
+    "id": "place-kudremukh",
+    "slug": "kudremukh",
+    "name": "Kudremukh",
+    "categories": [
+      "hill"
+    ],
+    "source_urls": [
+      "https://karnatakatourism.org/en/attractions/"
+    ],
+    "district": "Chikkamagaluru",
+    "latitude": null,
+    "longitude": null,
+    "aliases": [],
+    "district_mapping_status": "editorial_geographic_assignment_review"
+  }
+]

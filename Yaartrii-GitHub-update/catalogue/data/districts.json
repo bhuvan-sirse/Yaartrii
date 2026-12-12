@@ -1,0 +1,126 @@
+[
+  {
+    "id": "district-bengaluru-urban",
+    "name": "Bengaluru Urban"
+  },
+  {
+    "id": "district-bengaluru-rural",
+    "name": "Bengaluru Rural"
+  },
+  {
+    "id": "district-mysuru",
+    "name": "Mysuru"
+  },
+  {
+    "id": "district-kodagu",
+    "name": "Kodagu"
+  },
+  {
+    "id": "district-chikkamagaluru",
+    "name": "Chikkamagaluru"
+  },
+  {
+    "id": "district-udupi",
+    "name": "Udupi"
+  },
+  {
+    "id": "district-uttara-kannada",
+    "name": "Uttara Kannada"
+  },
+  {
+    "id": "district-dakshina-kannada",
+    "name": "Dakshina Kannada"
+  },
+  {
+    "id": "district-gadag",
+    "name": "Gadag"
+  },
+  {
+    "id": "district-chamarajanagara",
+    "name": "Chamarajanagara"
+  },
+  {
+    "id": "district-shivamogga",
+    "name": "Shivamogga"
+  },
+  {
+    "id": "district-belagavi",
+    "name": "Belagavi"
+  },
+  {
+    "id": "district-ballari",
+    "name": "Ballari"
+  },
+  {
+    "id": "district-raichur",
+    "name": "Raichur"
+  },
+  {
+    "id": "district-tumakuru",
+    "name": "Tumakuru"
+  },
+  {
+    "id": "district-vijayanagara",
+    "name": "Vijayanagara"
+  },
+  {
+    "id": "district-dharwad",
+    "name": "Dharwad"
+  },
+  {
+    "id": "district-mandya",
+    "name": "Mandya"
+  },
+  {
+    "id": "district-yadgiri",
+    "name": "Yadgiri"
+  },
+  {
+    "id": "district-davanagere",
+    "name": "Davanagere"
+  },
+  {
+    "id": "district-kalaburagi",
+    "name": "Kalaburagi"
+  },
+  {
+    "id": "district-haveri",
+    "name": "Haveri"
+  },
+  {
+    "id": "district-chitradurga",
+    "name": "Chitradurga"
+  },
+  {
+    "id": "district-kolar",
+    "name": "Kolar"
+  },
+  {
+    "id": "district-hassan",
+    "name": "Hassan"
+  },
+  {
+    "id": "district-chikkaballapur",
+    "name": "Chikkaballapur"
+  },
+  {
+    "id": "district-ramanagara",
+    "name": "Ramanagara"
+  },
+  {
+    "id": "district-bagalkote",
+    "name": "Bagalkote"
+  },
+  {
+    "id": "district-bidar",
+    "name": "Bidar"
+  },
+  {
+    "id": "district-koppal",
+    "name": "Koppal"
+  },
+  {
+    "id": "district-vijayapura",
+    "name": "Vijayapura"
+  }
+]
