@@ -13,6 +13,8 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   images: {
+    loader: "custom",
+    loaderFile: "./src/lib/destination-loader.ts",
     remotePatterns: [
       { protocol: "https", hostname: "images.unsplash.com" },
     ],
@@ -29,4 +31,5 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
 

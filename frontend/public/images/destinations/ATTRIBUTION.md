@@ -20,3 +20,4 @@ Source: Wikimedia Commons. Images are used under their individual Commons licens
 - `kudremukh.jpg` — “Kudremukh National Park.jpg”; [Wikimedia Commons file](https://commons.wikimedia.org/wiki/File:Kudremukh_National_Park.jpg)
 - `shivanasamudra.jpg` — “Kaveri @ Shivanasamudra falls.jpg”; [Wikimedia Commons file](https://commons.wikimedia.org/wiki/File:Kaveri_%40_Shivanasamudra_falls.jpg)
 - `sringeri.jpg` — “Rajagopuram of the Sringeri Sarada peetham.jpg”; [Wikimedia Commons file](https://commons.wikimedia.org/wiki/File:Rajagopuram_of_the_Sringeri_Sarada_peetham.jpg)
+The 480, 1080 and 1920 WebP versions are resized conversions of the corresponding JPEGs listed above. Each uses the credit and licence of the original photograph.
