@@ -1,0 +1,66 @@
+[
+  {
+    "id": "bengaluru-jatre",
+    "name": "Bengaluru Jatre",
+    "place": "Bengaluru",
+    "when": "4–13 December 2026",
+    "description": "Neighbourhood stages across Bengaluru host folk troupes, concerts and public performances. The finale for this edition is at Manekshaw Parade Ground.",
+    "source": "https://karnatakatourism.org/en/events/bengaluru-jatre/"
+  },
+  {
+    "id": "kadalekai",
+    "name": "Kadalekai Parishe",
+    "place": "Bengaluru",
+    "when": "5–8 December 2026",
+    "description": "Groundnut growers gather around Basavanagudi’s Bull Temple for a harvest fair. Browse the stalls along the temple and Bugle Rock Park stretch.",
+    "source": "https://karnatakatourism.org/en/events/kadalekai-parishe-event/"
+  },
+  {
+    "id": "dasara",
+    "name": "Mysuru Dasara",
+    "place": "Mysuru",
+    "when": "11–21 October 2026",
+    "description": "Chamundi Hill hosts the opening rituals. The programme continues with music and palace festivities before the Jambu Savari procession.",
+    "source": "https://karnatakatourism.org/en/blogs/mysuru-dasara/"
+  },
+  {
+    "id": "hampi",
+    "name": "Hampi Utsava",
+    "place": "Hampi",
+    "when": "13–15 February 2026",
+    "description": "Music and dance among the Vijayanagara monuments recall the city’s imperial history. The festival is also called Vijaya Utsava.",
+    "source": "https://karnatakatourism.org/en/events/hampi-utsav/"
+  },
+  {
+    "id": "pattadakal",
+    "name": "Pattadakal Dance Festival",
+    "place": "Pattadakal",
+    "when": "January or February · dates vary",
+    "description": "Classical dancers perform near the Chalukyan temples on the Malaprabha River. Check the tourism guide for the edition you plan to attend.",
+    "source": "https://karnatakatourism.org/destinations/pattadakal/"
+  },
+  {
+    "id": "ugadi",
+    "name": "Ugadi",
+    "place": "Karnataka",
+    "when": "Spring · lunar calendar",
+    "description": "The Kannada New Year welcomes spring with traditional household and community observances.",
+    "source": "https://karnatakatourism.org/en/events/"
+  },
+  {
+    "id": "kambala",
+    "name": "Kambala",
+    "place": "Coastal Karnataka",
+    "when": "Local race schedules vary",
+    "description": "Coastal communities gather for traditional buffalo races. Each venue has its own programme.",
+    "source": "https://karnatakatourism.org/en/events/"
+  },
+  {
+    "id": "mahamastaka",
+    "name": "Mahamastakabhisheka",
+    "place": "Shravanabelagola",
+    "when": "Periodic observance · confirm edition",
+    "description": "This Jain ceremonial gathering centres on the hilltop Bahubali statue in Shravanabelagola.",
+    "source": "https://karnatakatourism.org/en/events/"
+  }
+]

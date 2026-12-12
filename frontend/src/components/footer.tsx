@@ -12,7 +12,7 @@ export function Footer() {
           <Link href="/explore" className="hover:underline">Explore</Link>
           <Link href="/festivals" className="hover:underline">Festivals</Link>
           <Link href="/stays" className="hover:underline">Stays</Link>
-          <Link href="/profile" className="hover:underline">About Yatrii</Link>
+          <Link href="/profile" className="hover:underline">Traveller profile</Link>
         </nav>
       </div>
       <div className="mt-8 flex flex-col gap-2 border-t border-[#242722]/10 pt-5 text-[10px] uppercase tracking-[0.12em] text-[#242722]/45 sm:flex-row sm:justify-between">
@@ -22,3 +22,4 @@ export function Footer() {
     </footer>
   );
 }
+

@@ -10,6 +10,7 @@ export function MobileDock() {
     <>
       {open && (
         <div className="fixed inset-x-3 bottom-20 z-50 grid grid-cols-3 gap-2 rounded-xl border border-[#203D32]/10 bg-[#F8F7F2] p-3 shadow-2xl md:hidden">
+          {["festivals","stays","food","transportation","budget","language"].map(path=><Link key={path} href={"/"+path} onClick={()=>setOpen(false)} className="rounded-lg py-3 text-center text-xs capitalize">{path}</Link>)}
           <Link href="/trip-planner" onClick={() => setOpen(false)} className="flex flex-col items-center gap-1 rounded-lg py-3 text-[10px] text-[#203D32]"><Sparkles className="size-5" />Trip planner</Link>
           <Link href="/saved" onClick={() => setOpen(false)} className="flex flex-col items-center gap-1 rounded-lg py-3 text-[10px] text-[#203D32]"><Heart className="size-5" />Saved trips</Link>
           <Link href="/profile" onClick={() => setOpen(false)} className="flex flex-col items-center gap-1 rounded-lg py-3 text-[10px] text-[#203D32]"><UserRound className="size-5" />Profile</Link>
@@ -25,3 +26,4 @@ export function MobileDock() {
     </>
   );
 }
+
