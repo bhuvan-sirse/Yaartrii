@@ -204,24 +204,18 @@ class ItineraryStore:
     def _load_revisions(self, conn: sqlite3.Connection, itinerary_id: str) -> list[ItineraryRevisionItem]:
         rows = conn.execute(
             """
-            SELECT revision_number, action, instruction, detected_language, model, created_at
+            SELECT json_object(
+                'revision_number', revision_number, 'action', "action",
+                'instruction', instruction, 'detected_language', detected_language,
+                'model', model, 'created_at', created_at
+            ) AS revision_payload
             FROM itinerary_revisions
             WHERE itinerary_id = ?
             ORDER BY revision_number ASC
             """,
             (itinerary_id,),
         ).fetchall()
-        return [
-            ItineraryRevisionItem(
-                revision_number=int(row["revision_number"]),
-                action=row["action"],
-                instruction=row["instruction"],
-                detected_language=row["detected_language"],
-                model=row["model"],
-                created_at=row["created_at"],
-            )
-            for row in rows
-        ]
+        return [ItineraryRevisionItem.model_validate_json(row["revision_payload"]) for row in rows]
 
     @staticmethod
     def _hydrate_record(
