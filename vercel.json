@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "web": { "root": "frontend", "framework": "nextjs" },
+    "catalogue": { "root": "catalogue", "runtime": "nodejs24.x", "entrypoint": "api.mjs" },
+    "backend": { "root": "backend", "runtime": "python3.12", "framework": "fastapi", "entrypoint": "main:app" }
+  },
+  "rewrites": [
+    { "source": "/travel-api/(.*)", "destination": { "service": "catalogue" } },
+    { "source": "/ai-api/(.*)", "destination": { "service": "backend" } },
+    { "source": "/(.*)", "destination": { "service": "web" } }
+  ]
+}
+

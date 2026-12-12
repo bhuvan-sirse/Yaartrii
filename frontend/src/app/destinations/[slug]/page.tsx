@@ -53,7 +53,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
         </div>
 
         <aside className="h-fit border-t border-[#203D32]/20 pt-6 lg:sticky lg:top-8">
-          <div className="flex gap-3"><SaveButton slug={destination.slug} name={destination.name} large /><Link href={`/trip-planner?destination=${encodeURIComponent(destination.name)}`} className="inline-flex h-12 flex-1 items-center justify-center rounded-full bg-[#C4A47C] px-5 text-xs font-semibold text-[#203D32]">Plan my trip</Link></div>
+          <div className="flex gap-4 text-sm underline"><Link href={`/stays?destination=${encodeURIComponent(destination.name)}`}>Browse stays</Link><Link href={`/food?destination=${encodeURIComponent(destination.name)}`}>Explore local food</Link></div><div className="flex gap-3"><SaveButton slug={destination.slug} name={destination.name} large /><Link href={`/trip-planner?destination=${encodeURIComponent(destination.name)}`} className="inline-flex h-12 flex-1 items-center justify-center rounded-full bg-[#C4A47C] px-5 text-xs font-semibold text-[#203D32]">Plan my trip</Link></div>
           <div className="mt-8 space-y-6 text-xs">
             <div><div className="flex items-center gap-2 font-semibold"><BedDouble className="size-4" />Nearby stays <span className="ml-auto text-[9px] text-[#242722]/40">Mock data</span></div><ul className="mt-3 space-y-2 text-[#242722]/60">{destination.nearbyServices.stays.map((item) => <li key={item}>{item}</li>)}</ul></div>
             <div><div className="flex items-center gap-2 font-semibold"><UtensilsCrossed className="size-4" />Nearby restaurants <span className="ml-auto text-[9px] text-[#242722]/40">Mock data</span></div><ul className="mt-3 space-y-2 text-[#242722]/60">{destination.nearbyServices.restaurants.map((item) => <li key={item}>{item}</li>)}</ul></div>
@@ -68,3 +68,4 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
     </main>
   );
 }
+

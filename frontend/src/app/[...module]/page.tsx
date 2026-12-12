@@ -1,19 +1,31 @@
 import Link from "next/link";
+import {notFound} from "next/navigation";
+import {CatalogueList} from "@/components/catalogue-list";
+import {TravelTools} from "@/components/travel-tools";
+import {FestivalGuide} from "@/components/festival-guide";
+import {TransportDesk} from "@/components/transport-desk";
+import {BudgetCalculator, Phrasebook, ProfileEditor} from "@/components/traveller-tools";
 
 export const instant = false;
+const titles:Record<string,string> = {festivals:"Festivals of Karnataka", stays:"Stays", food:"Local food", transportation:"Transportation", bookings:"My bookings", assistant:"Travel assistant", "trip-planner":"Trip planner", budget:"Budget calculator", language:"Language helper", profile:"Traveller profile"};
 
-export default async function PlaceholderPage({ params }: { params: Promise<{ module: string[] }> }) {
-  const { module } = await params;
-  const title = module.map((part) => part.replace(/-/g, " ")).join(" · ");
-
-  return (
-    <main className="min-h-dvh bg-[#F8F7F2] px-6 py-24 text-[#242722] md:ml-[68px] md:px-12">
-      <div className="mx-auto max-w-3xl border-t border-[#203D32]/20 pt-10">
-        <p className="mb-4 text-[10px] font-bold uppercase tracking-[0.24em] text-[#203D32]/60">Yatrii experience</p>
-        <h1 className="font-heading text-5xl capitalize md:text-7xl">{title}</h1>
-        <p className="mt-6 max-w-lg text-sm leading-7 text-[#242722]/60">This journey is being thoughtfully prepared. In the meantime, return to the curated Karnataka guide.</p>
-        <Link href="/" className="mt-8 inline-flex border-b border-[#203D32] pb-1 text-xs font-semibold">Return home</Link>
-      </div>
-    </main>
-  );
+export default async function ModulePage({params,searchParams}:{params:Promise<{module:string[]}>;searchParams:Promise<{destination?:string}>}) {
+  const route=(await params).module.join("/");
+  if(!Object.hasOwn(titles,route)) notFound();
+  const query=await searchParams;
+  const destination=typeof query.destination==="string"?query.destination:"";
+  let content;
+  switch(route) {
+    case "festivals": content=<FestivalGuide/>; break;
+    case "transportation": case "bookings": content=<TransportDesk key={route} tickets={route==="bookings"}/>;break;
+    case "stays": case "food": content=<CatalogueList key={route+destination} resource={route} initialDestination={destination}/>;break;
+    case "assistant": case "trip-planner": content=<TravelTools key={route+destination} chat={route==="assistant"} destination={destination}/>;break;
+    case "budget": content=<BudgetCalculator/>;break;
+    case "language": content=<Phrasebook/>;break;
+    case "profile": content=<ProfileEditor/>;break;
+  }
+  return <main className="min-h-dvh bg-[#F8F7F2] px-5 py-20 text-[#242722] md:ml-[68px] md:px-12"><div className="mx-auto max-w-6xl">
+    <Link href="/explore" className="text-sm underline">Back to explore</Link>
+    <h1 className="mt-5 font-heading text-5xl md:text-7xl">{titles[route]}</h1>{content}</div></main>;
 }
+

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "food-idli",
+    "name": "Idli",
+    "category": "Breakfast",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-medu-vada",
+    "name": "Medu Vada",
+    "category": "Breakfast",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-plain-dosa",
+    "name": "Plain Dosa",
+    "category": "Breakfast",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-set-dosa",
+    "name": "Set Dosa",
+    "category": "Breakfast",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-rava-dosa",
+    "name": "Rava Dosa",
+    "category": "Breakfast",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-benne-dosa",
+    "name": "Benne Dosa",
+    "category": "Breakfast",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-thatte-idli",
+    "name": "Thatte Idli",
+    "category": "Breakfast",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-upma",
+    "name": "Upma",
+    "category": "Breakfast",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-poori",
+    "name": "Poori",
+    "category": "Breakfast",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-avalakki",
+    "name": "Avalakki",
+    "category": "Breakfast",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-ragi-dosa",
+    "name": "Ragi Dosa",
+    "category": "Breakfast",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-chitranna",
+    "name": "Chitranna",
+    "category": "Rice",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-puliyogare",
+    "name": "Puliyogare",
+    "category": "Rice",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-vangi-bath",
+    "name": "Vangi Bath",
+    "category": "Rice",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-curd-rice",
+    "name": "Curd Rice",
+    "category": "Rice",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-vegetable-pulao",
+    "name": "Vegetable Pulao",
+    "category": "Rice",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-donne-biryani",
+    "name": "Donne Biryani",
+    "category": "Rice",
+    "diet": "non_veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-chicken-biryani",
+    "name": "Chicken Biryani",
+    "category": "Rice",
+    "diet": "non_veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-mutton-biryani",
+    "name": "Mutton Biryani",
+    "category": "Rice",
+    "diet": "non_veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-egg-biryani",
+    "name": "Egg Biryani",
+    "category": "Rice",
+    "diet": "non_veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-vegetable-biryani",
+    "name": "Vegetable Biryani",
+    "category": "Rice",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-ragi-mudde",
+    "name": "Ragi Mudde",
+    "category": "Traditional",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-soppina-saaru",
+    "name": "Soppina Saaru",
+    "category": "Traditional",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-huli",
+    "name": "Huli",
+    "category": "Traditional",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-obbattu",
+    "name": "Obbattu",
+    "category": "Traditional",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-holige",
+    "name": "Holige",
+    "category": "Traditional",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-nuchinunde",
+    "name": "Nuchinunde",
+    "category": "Traditional",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-majjige-huli",
+    "name": "Majjige Huli",
+    "category": "Traditional",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-bamboo-shoot-curry",
+    "name": "Bamboo Shoot Curry",
+    "category": "Traditional",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-kotte-kadubu",
+    "name": "Kotte Kadubu",
+    "category": "Traditional",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-kayi-kadubu",
+    "name": "Kayi Kadubu",
+    "category": "Traditional",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-udupi-thali",
+    "name": "Udupi Thali",
+    "category": "Traditional",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-kodava-thali",
+    "name": "Kodava Thali",
+    "category": "Traditional",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-malnad-meals",
+    "name": "Malnad Meals",
+    "category": "Traditional",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-masala-vada",
+    "name": "Masala Vada",
+    "category": "Snacks",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-onion-bajji",
+    "name": "Onion Bajji",
+    "category": "Snacks",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-banana-bajji",
+    "name": "Banana Bajji",
+    "category": "Snacks",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-potato-bajji",
+    "name": "Potato Bajji",
+    "category": "Snacks",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-sago-vada",
+    "name": "Sago Vada",
+    "category": "Snacks",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-nippattu",
+    "name": "Nippattu",
+    "category": "Snacks",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-kodubale",
+    "name": "Kodubale",
+    "category": "Snacks",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-churmuri",
+    "name": "Churmuri",
+    "category": "Snacks",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-pani-puri",
+    "name": "Pani Puri",
+    "category": "Snacks",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-masala-puri",
+    "name": "Masala Puri",
+    "category": "Snacks",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-bhel-puri",
+    "name": "Bhel Puri",
+    "category": "Snacks",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-samosa",
+    "name": "Samosa",
+    "category": "Snacks",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-belagavi-kunda",
+    "name": "Belagavi Kunda",
+    "category": "Sweets",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-gokak-karadantu",
+    "name": "Gokak Karadantu",
+    "category": "Sweets",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-amingad-karadantu",
+    "name": "Amingad Karadantu",
+    "category": "Sweets",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-payasa",
+    "name": "Payasa",
+    "category": "Sweets",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-rava-ladoo",
+    "name": "Rava Ladoo",
+    "category": "Sweets",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-besan-ladoo",
+    "name": "Besan Ladoo",
+    "category": "Sweets",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-jalebi",
+    "name": "Jalebi",
+    "category": "Sweets",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-gulab-jamun",
+    "name": "Gulab Jamun",
+    "category": "Sweets",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-halwa",
+    "name": "Halwa",
+    "category": "Sweets",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-tea",
+    "name": "Tea",
+    "category": "Beverages",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-buttermilk",
+    "name": "Buttermilk",
+    "category": "Beverages",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-tender-coconut",
+    "name": "Tender Coconut",
+    "category": "Beverages",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-sugarcane-juice",
+    "name": "Sugarcane Juice",
+    "category": "Beverages",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-lime-soda",
+    "name": "Lime Soda",
+    "category": "Beverages",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-fruit-juice",
+    "name": "Fruit Juice",
+    "category": "Beverages",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-lassi",
+    "name": "Lassi",
+    "category": "Beverages",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-badam-milk",
+    "name": "Badam Milk",
+    "category": "Beverages",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-chapati",
+    "name": "Chapati",
+    "category": "North Indian",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-naan",
+    "name": "Naan",
+    "category": "North Indian",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-dal-tadka",
+    "name": "Dal Tadka",
+    "category": "North Indian",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-paneer-butter-masala",
+    "name": "Paneer Butter Masala",
+    "category": "North Indian",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-chana-masala",
+    "name": "Chana Masala",
+    "category": "North Indian",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-rajma",
+    "name": "Rajma",
+    "category": "North Indian",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-aloo-paratha",
+    "name": "Aloo Paratha",
+    "category": "North Indian",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-vegetable-fried-rice",
+    "name": "Vegetable Fried Rice",
+    "category": "Other",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-chicken-fried-rice",
+    "name": "Chicken Fried Rice",
+    "category": "Other",
+    "diet": "non_veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-vegetable-noodles",
+    "name": "Vegetable Noodles",
+    "category": "Other",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-gobi-manchurian",
+    "name": "Gobi Manchurian",
+    "category": "Other",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-sandwich",
+    "name": "Sandwich",
+    "category": "Other",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-burger",
+    "name": "Burger",
+    "category": "Other",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-pizza",
+    "name": "Pizza",
+    "category": "Other",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-fruit-bowl",
+    "name": "Fruit Bowl",
+    "category": "Other",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-salad",
+    "name": "Salad",
+    "category": "Other",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  },
+  {
+    "id": "food-millet-bowl",
+    "name": "Millet Bowl",
+    "category": "Other",
+    "diet": "veg",
+    "source_url": null,
+    "verification_status": "editorial_catalogue_candidate_needs_source_or_menu",
+    "orderable": false,
+    "price_inr": null
+  }
+]
